@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منصة مناقصات البرمجيات وERP وAI | Digital Economics</title>
+<meta name="description" content="رصد عام لمناقصات البرمجيات وأنظمة ERP والذكاء الاصطناعي والبيانات والأمن السيبراني في مصر من مصادر رسمية ومجمعة.">
+<link rel="icon" href="assets/de-logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@600;800&family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand"><img src="assets/de-logo.svg" alt="Digital Economics"><span>Digital Economics</span></div>
+    <h1>منصة مناقصات البرمجيات وERP وAI</h1>
+    <p>رصد عام لمناقصات البرمجيات وأنظمة تخطيط الموارد والذكاء الاصطناعي والبيانات والأمن السيبراني في مصر، من مصادر رسمية ودولية ومجمعة. تُحدّث البيانات تلقائيًا كل 12 ساعة.</p>
+    <p class="warn">نسخة عامة للاطلاع: لا تحتوي أي ملاحظات داخلية. حالة المتابعة والملاحظات التي تكتبها هنا تُحفظ في متصفحك فقط ولا تُرسل لأي خادم.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="toolbar" aria-label="البحث والفلاتر">
+    <input id="q" type="search" placeholder="ابحث بالجهة أو الوصف أو الكلمات المفتاحية…">
+    <select id="field"><option value="">كل المجالات</option></select>
+    <select id="source"><option value="">كل المصادر</option></select>
+    <select id="rel">
+      <option value="0">كل درجات الصلة</option><option value="80">صلة 80 فأكثر</option>
+      <option value="60">صلة 60 فأكثر</option><option value="40">صلة 40 فأكثر</option>
+    </select>
+    <select id="deadline">
+      <option value="">كل حالات الموعد</option><option value="open">موعد لم يمر</option>
+      <option value="soon">ينتهي خلال 14 يومًا</option><option value="past">موعد مر</option>
+      <option value="unknown">موعد غير مذكور</option>
+    </select>
+    <select id="sort">
+      <option value="relevance">الأعلى صلة</option><option value="newest">الأحدث نشرًا</option>
+      <option value="deadline">الأقرب موعدًا</option>
+    </select>
+    <button id="csv" type="button">تصدير CSV</button>
+  </section>
+  <p id="count" class="count"></p>
+  <section id="list" class="grid"></section>
+  <p id="empty" class="empty" hidden>لا توجد مناقصات مطابقة للفلاتر الحالية.</p>
+
+  <section class="sources">
+    <h2>سجل المصادر</h2>
+    <p>حالة الوصول وآخر فحص لكل مصدر. المصادر المقيدة أو التي تتطلب تسجيل دخول مسجلة بحالتها، ولا يتم تجاوز أي حماية أو اشتراك.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>المصدر</th><th>النوع</th><th>حالة الوصول</th><th>آخر فحص</th><th>مسح / ذو صلة / جديد</th><th>آخر خطأ</th></tr></thead>
+      <tbody id="sourcesBody"></tbody>
+    </table></div>
+  </section>
+</main>
+<footer class="wrap">
+  <p>البيانات مجمعة آليًا من مصادر منشورة وقد تتغير أو تنتهي؛ تحقق دائمًا من المصدر الرسمي قبل التقديم. الحقول غير المذكورة في المصدر تظهر «غير مذكور» ولا يتم تخمينها.</p>
+</footer>
+
+<div id="modal" class="modal" hidden role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button id="closeModal" class="close" type="button" aria-label="إغلاق">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
