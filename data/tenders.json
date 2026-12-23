@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-22T19:15:09.837Z",
-  "tenderCount": 96,
+  "generatedAt": "2026-12-23T05:54:15.526Z",
+  "tenderCount": 97,
   "sourceCount": 23,
   "note": "بيانات عامة مجمعة من مصادر منشورة؛ الحقول غير المذكورة في المصدر تظهر غير مذكور."
  },
@@ -1408,7 +1408,7 @@
    "guaranteeRaw": null,
    "primarySource": "ebrd",
    "firstSeenAt": "2026-12-20T22:26:11.229Z",
-   "lastUpdatedAt": "2026-12-22T19:15:09.837Z",
+   "lastUpdatedAt": "2026-12-23T05:54:15.526Z",
    "id": "t-361fd28b8bad",
    "fullText": "View Notice | ECEPP function loadDialog() { var sessionAlive = \"1800\"; var notifyBefore = \"300\"; setTimeout(function () { alertify.alert(\"You are about to be logged out due to inactivity, please press 'OK' to continue using ECEPP.\") .setting({ 'onok': function () { $.get(\"/\", function (data, status) { }); clearTimeout(interval); loadDialog(); }, }) .setHeader('Session Timeout'); var interval = setTimeout(function () { $(\"body\").append(' Your browser does not support iframes. '); $(\"body\").append(' Your browser does not support iframes. '); alertify.alert(\"You have been logged out due to inactivity, please press 'OK' and then log back in to ECEPP.\") .setting({ 'onok': function () { window.location = '/delta/logout.jsp'; }, 'onclose': function () { window.location = '/delta/logout.jsp'; } }).setHeader('Session Timeout'); }, notifyBefore * 1000); }, (sessionAlive - notifyBefore) * 1000); }; loadDialog(); FilePond.registerPlugin(FilePondPluginFileValidateSize); $(document).ready(function() { $(\".chosen\").chosen(); }); $(function() { $(\".chosen-select\").chosen(); }); Skip to main content. Attention Translation are provided to assist users. Please note that any data entered into the system must only be entered in English. OK Attention Translation are provided to assist users. Please note that any data entered into the system must only be entered in English. OK --> Login / Register Home About EBRD Help Security Terms and Conditions Privacy Policy Home About EBRD --> Registration Search Opportunities News & Updates Help --> Egypt: ENTERPRISE RESOURCE PROGRAM (ERP) SYSTEM PHASE 1 AT ECM Invitation For Tenders Two Stage Project Name: CAIRO METRO LINE 1 MODERNISATION EBRD Project ID: 48298 Country: Egypt Client Name: National Authority for Tunnels ECEPP ID: 39962660 Procurement Exercise Name: ENTERPRISE RESOURCE PROGRAM (ERP) SYSTEM PHASE 1 AT ECM Procurement Exercise Description: Goods and Related Services in order to implement a comprehensive and integrated Enterprise Resource Planning (ERP) system . The system shall integrate all the required modules for metro system optimization and performance improvement. Type of Procurement: Goods Procurement Method: Open Tender Two Stage Business Sector: Municipal and Environmental Infrastructure Notice Type: Invitation For Tenders Two Stage Publication Date: 24/11/2026 11:19 Issue Date: 23/11/2026 13:00 Closing Date: 23/01/2027 10:00 Opportunity Status This opportunity is for information purposes only This opportunity is not yet open for response This opportunity is now open for response This opportunity is now closed for response Access Opportunity This opportunity is now open for response This opportunity is now open for you to view the documents loaded by the named client. Please use the \"Access Opportunity\" button to register/log in, view the documents and, if required, complete your response for this opportunity. Invitation For Tenders Two Stage 1. Funding Details The above named client intends to use part of the proceeds of a loan from/grant administered by the European Bank for Reconstruction and Development (the Bank) towards the cost of the above named contract(s). Additional financing information: NA 2. Information on the Procurement Exercise Contracts will be subject to the Bank's Procurement Policies and Rules and are open for participation for firms from any country, unless otherwise specified in the procurement documents. The type of contract and the procurement method is stated above. A full description of the procurement exercise is available within the documentation and is available free of charge in ECEPP. The documentation will include such information as: detailed technical and financial requirements; any information on lots; the expected outcome; eligibility and qualification requirements; contract start date; planned contract duration; any response requirements; any other relevant information. This procurement exercise will be conducted using the EBRD Client E-Procurement P",
    "sources": [
@@ -2684,6 +2684,48 @@
    "id": "t-f02d7193cb60",
    "fullText": "الشركة القابضة لكهرباء مصر شركة المحطات المائية لإنتاج الكهرباء إدارة المشتريات والمخازن السد العالي غرب – أسوان رقم بريدي 81521 purchases@hpgc.com.eg تعلن الشركة عن تأجيل جلسة فتح المظاريف للمناقصة العامة رقم 2/2025/2026 لعملية تطوير نظام التحكم الموزع “DCS” بمحطة توليد كهرباء السد العالي ومحطة توليد كهرباء خزان أسوان الأولى وأجهزة الوقايات بمحطة توليد خزان أسوان الأولى لتصبح الجلسة يوم 9/3/2026 بدلا من يوم 14/1/2026 مع بقاء كافة الشروط السابقة كما هي عن جريدة الأهرام",
    "sources": []
+  },
+  {
+   "id": "t-bb4f1e8abfbb",
+   "entity": "شركة مياه الشرب والصرف الصحي بدمياط",
+   "description": "شركة مياه الشرب والصرف الصحي بدمياط",
+   "publishedAt": "2026-12-22T22:16:39.000Z",
+   "publishedKnown": true,
+   "tenderType": null,
+   "tenderNumber": null,
+   "field": "برمجيات وتطبيقات",
+   "fields": [
+    "برمجيات وتطبيقات"
+   ],
+   "matchedKeywords": [
+    "برنامج"
+   ],
+   "relevance": 42,
+   "matchReason": "طابقت كلمات: برنامج — المجال الأساسي برمجيات وتطبيقات",
+   "newspaper": "Hot Information",
+   "sourceUrl": "https://hotinformation.news/%d8%b4%d8%b1%d9%83%d8%a9-%d9%85%d9%8a%d8%a7%d9%87-%d8%a7%d9%84%d8%b4%d8%b1%d8%a8-%d9%88%d8%a7%d9%84%d8%b5%d8%b1%d9%81-%d8%a7%d9%84%d8%b5%d8%ad%d9%8a-%d8%a8%d8%af%d9%85%d9%8a%d8%a7%d8%b7-31/",
+   "applyUrl": null,
+   "applyInfo": null,
+   "deadlineDate": null,
+   "deadlineRaw": null,
+   "inquiryDate": null,
+   "inquiryRaw": null,
+   "bookletDeadlineDate": null,
+   "bookletDeadlineRaw": null,
+   "bookletPriceRaw": null,
+   "guaranteeRaw": null,
+   "primarySource": "hotinformation",
+   "firstSeenAt": "2026-12-23T05:54:15.526Z",
+   "lastUpdatedAt": "2026-12-23T05:54:15.526Z",
+   "fullText": "الغاء مناقصة عامة رقم 47/2026/2027 لعملية تجديد رخصة برنامج الحماية الخاص بالهاند هيلد عن جريدة الجمهورية",
+   "sources": [
+    {
+     "sourceKey": "hotinformation",
+     "sourceName": "هوت انفورميشن — قسم المناقصات",
+     "sourceUrl": "https://hotinformation.news/%d8%b4%d8%b1%d9%83%d8%a9-%d9%85%d9%8a%d8%a7%d9%87-%d8%a7%d9%84%d8%b4%d8%b1%d8%a8-%d9%88%d8%a7%d9%84%d8%b5%d8%b1%d9%81-%d8%a7%d9%84%d8%b5%d8%ad%d9%8a-%d8%a8%d8%af%d9%85%d9%8a%d8%a7%d8%b7-31/",
+     "applyUrl": null
+    }
+   ]
   },
   {
    "entity": "المعهد القومي للحوكمة والتنمية المستدامة",
