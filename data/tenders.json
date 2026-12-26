@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-26T05:46:04.708Z",
-  "tenderCount": 103,
+  "generatedAt": "2026-12-26T17:38:45.975Z",
+  "tenderCount": 106,
   "sourceCount": 23,
   "note": "بيانات عامة مجمعة من مصادر منشورة؛ الحقول غير المذكورة في المصدر تظهر غير مذكور."
  },
@@ -365,6 +365,53 @@
    "id": "t-4b295c20eae7",
    "fullText": "ممارسة عامة رقم 37/2025/2026 لعملية توفير خدمات الدعم الفني وتراخيص الاستخدام ونظام ذكاء اصطناعي لمنظومة وزارة بلا أوراق “تراسل” لوزارة الداخلية (جلسة الاستفسارات يوم 29/4/2026) عن جريدة الجمهورية",
    "sources": []
+  },
+  {
+   "id": "t-3d9d9a0fb2a9",
+   "entity": "شركة مياه الشرب والصرف الصحي بالمنيا",
+   "description": "شركة مياه الشرب والصرف الصحي بالمنيا",
+   "publishedAt": "2026-12-26T09:25:50.000Z",
+   "publishedKnown": true,
+   "tenderType": null,
+   "tenderNumber": null,
+   "field": "أمن سيبراني",
+   "fields": [
+    "أمن سيبراني",
+    "دعم فني وتشغيل أنظمة",
+    "بنية تحتية وشبكات وتراخيص"
+   ],
+   "matchedKeywords": [
+    "firewall",
+    "fortigate",
+    "تجديد تراخيص",
+    "تراخيص"
+   ],
+   "relevance": 78,
+   "matchReason": "طابقت كلمات: firewall، fortigate، تجديد تراخيص، تراخيص — المجال الأساسي أمن سيبراني",
+   "newspaper": "Hot Information",
+   "sourceUrl": "https://hotinformation.news/%d8%b4%d8%b1%d9%83%d8%a9-%d9%85%d9%8a%d8%a7%d9%87-%d8%a7%d9%84%d8%b4%d8%b1%d8%a8-%d9%88%d8%a7%d9%84%d8%b5%d8%b1%d9%81-%d8%a7%d9%84%d8%b5%d8%ad%d9%8a-%d8%a8%d8%a7%d9%84%d9%85%d9%86%d9%8a%d8%a7-68/",
+   "applyUrl": null,
+   "applyInfo": null,
+   "deadlineDate": null,
+   "deadlineRaw": null,
+   "inquiryDate": null,
+   "inquiryRaw": null,
+   "bookletDeadlineDate": null,
+   "bookletDeadlineRaw": null,
+   "bookletPriceRaw": null,
+   "guaranteeRaw": null,
+   "primarySource": "hotinformation",
+   "firstSeenAt": "2026-12-26T17:38:45.975Z",
+   "lastUpdatedAt": "2026-12-26T17:38:45.975Z",
+   "fullText": "مناقصة عامة رقم 33/2026/2027 لعملية تجديد تراخيص أجهزة جدار الحماية FortiGate Firewalls بالشركة (للشركة الحق في قبول أو رفض أي عطاء بدون ابداء الأسباب) عن جريدة الجمهورية",
+   "sources": [
+    {
+     "sourceKey": "hotinformation",
+     "sourceName": "هوت انفورميشن — قسم المناقصات",
+     "sourceUrl": "https://hotinformation.news/%d8%b4%d8%b1%d9%83%d8%a9-%d9%85%d9%8a%d8%a7%d9%87-%d8%a7%d9%84%d8%b4%d8%b1%d8%a8-%d9%88%d8%a7%d9%84%d8%b5%d8%b1%d9%81-%d8%a7%d9%84%d8%b5%d8%ad%d9%8a-%d8%a8%d8%a7%d9%84%d9%85%d9%86%d9%8a%d8%a7-68/",
+     "applyUrl": null
+    }
+   ]
   },
   {
    "entity": "وزارة التربية والتعليم والتعليم الفني",
@@ -1408,7 +1455,7 @@
    "guaranteeRaw": null,
    "primarySource": "ebrd",
    "firstSeenAt": "2026-12-20T22:26:11.229Z",
-   "lastUpdatedAt": "2026-12-26T05:46:04.708Z",
+   "lastUpdatedAt": "2026-12-26T17:38:45.975Z",
    "id": "t-361fd28b8bad",
    "fullText": "View Notice | ECEPP function loadDialog() { var sessionAlive = \"1800\"; var notifyBefore = \"300\"; setTimeout(function () { alertify.alert(\"You are about to be logged out due to inactivity, please press 'OK' to continue using ECEPP.\") .setting({ 'onok': function () { $.get(\"/\", function (data, status) { }); clearTimeout(interval); loadDialog(); }, }) .setHeader('Session Timeout'); var interval = setTimeout(function () { $(\"body\").append(' Your browser does not support iframes. '); $(\"body\").append(' Your browser does not support iframes. '); alertify.alert(\"You have been logged out due to inactivity, please press 'OK' and then log back in to ECEPP.\") .setting({ 'onok': function () { window.location = '/delta/logout.jsp'; }, 'onclose': function () { window.location = '/delta/logout.jsp'; } }).setHeader('Session Timeout'); }, notifyBefore * 1000); }, (sessionAlive - notifyBefore) * 1000); }; loadDialog(); FilePond.registerPlugin(FilePondPluginFileValidateSize); $(document).ready(function() { $(\".chosen\").chosen(); }); $(function() { $(\".chosen-select\").chosen(); }); Skip to main content. Attention Translation are provided to assist users. Please note that any data entered into the system must only be entered in English. OK Attention Translation are provided to assist users. Please note that any data entered into the system must only be entered in English. OK --> Login / Register Home About EBRD Help Security Terms and Conditions Privacy Policy Home About EBRD --> Registration Search Opportunities News & Updates Help --> Egypt: ENTERPRISE RESOURCE PROGRAM (ERP) SYSTEM PHASE 1 AT ECM Invitation For Tenders Two Stage Project Name: CAIRO METRO LINE 1 MODERNISATION EBRD Project ID: 48298 Country: Egypt Client Name: National Authority for Tunnels ECEPP ID: 39962660 Procurement Exercise Name: ENTERPRISE RESOURCE PROGRAM (ERP) SYSTEM PHASE 1 AT ECM Procurement Exercise Description: Goods and Related Services in order to implement a comprehensive and integrated Enterprise Resource Planning (ERP) system . The system shall integrate all the required modules for metro system optimization and performance improvement. Type of Procurement: Goods Procurement Method: Open Tender Two Stage Business Sector: Municipal and Environmental Infrastructure Notice Type: Invitation For Tenders Two Stage Publication Date: 24/11/2026 11:19 Issue Date: 23/11/2026 13:00 Closing Date: 23/01/2027 10:00 Opportunity Status This opportunity is for information purposes only This opportunity is not yet open for response This opportunity is now open for response This opportunity is now closed for response Access Opportunity This opportunity is now open for response This opportunity is now open for you to view the documents loaded by the named client. Please use the \"Access Opportunity\" button to register/log in, view the documents and, if required, complete your response for this opportunity. Invitation For Tenders Two Stage 1. Funding Details The above named client intends to use part of the proceeds of a loan from/grant administered by the European Bank for Reconstruction and Development (the Bank) towards the cost of the above named contract(s). Additional financing information: NA 2. Information on the Procurement Exercise Contracts will be subject to the Bank's Procurement Policies and Rules and are open for participation for firms from any country, unless otherwise specified in the procurement documents. The type of contract and the procurement method is stated above. A full description of the procurement exercise is available within the documentation and is available free of charge in ECEPP. The documentation will include such information as: detailed technical and financial requirements; any information on lots; the expected outcome; eligibility and qualification requirements; contract start date; planned contract duration; any response requirements; any other relevant information. This procurement exercise will be conducted using the EBRD Client E-Procurement P",
    "sources": [
@@ -1549,6 +1596,50 @@
    "id": "t-58978a563af7",
    "fullText": "مناقصة عامة رقم 35/2025/2026 لعملية توريد عدد 22 جهاز كمبيوتر جديد “طبقا للمواصفات المرفقة” وتوريد جهاز Firewall ماركة Fortigate وتوريد جهاز تخزين بيانات مركزي Storage Unit بمساحة تخزين لا تقل عن 5 تيرابايات توريد برنامج Kaspersky Anti-virus لعدد 150 جهاز برخصة لمدة سنة وتجدد سنويا وتوريد برنامج النسخ الاحتياطية Backup Software برخصة تصلح لعدد 5 أجهزة سيرفر عن جريدة الجمهورية",
    "sources": []
+  },
+  {
+   "id": "t-0b1df87aef81",
+   "entity": "مؤسسة الأهرام الصحفية",
+   "description": "مؤسسة الأهرام الصحفية",
+   "publishedAt": "2026-12-26T09:16:21.000Z",
+   "publishedKnown": true,
+   "tenderType": null,
+   "tenderNumber": null,
+   "field": "أمن سيبراني",
+   "fields": [
+    "أمن سيبراني",
+    "بنية تحتية وشبكات وتراخيص"
+   ],
+   "matchedKeywords": [
+    "fortigate",
+    "تراخيص"
+   ],
+   "relevance": 54,
+   "matchReason": "طابقت كلمات: fortigate، تراخيص — المجال الأساسي أمن سيبراني",
+   "newspaper": "Hot Information",
+   "sourceUrl": "https://hotinformation.news/%d9%85%d8%a4%d8%b3%d8%b3%d8%a9-%d8%a7%d9%84%d8%a3%d9%87%d8%b1%d8%a7%d9%85-%d8%a7%d9%84%d8%b5%d8%ad%d9%81%d9%8a%d8%a9-15/",
+   "applyUrl": null,
+   "applyInfo": null,
+   "deadlineDate": null,
+   "deadlineRaw": null,
+   "inquiryDate": null,
+   "inquiryRaw": null,
+   "bookletDeadlineDate": null,
+   "bookletDeadlineRaw": null,
+   "bookletPriceRaw": null,
+   "guaranteeRaw": null,
+   "primarySource": "hotinformation",
+   "firstSeenAt": "2026-12-26T17:38:45.975Z",
+   "lastUpdatedAt": "2026-12-26T17:38:45.975Z",
+   "fullText": "تأجيل الممارسة العامة رقم 4/2026 لعملية تجديد باقة تراخيص الحماية الموحدة والدعم الفني لمنظومة جدار الحماية الدائمة FORTIGUARD UNIFIED THREAT PROTECTION UTP BUNDL E +FORTICARE PREMIUM FORTIGATE 2601F HA CLUSTEER-ACTIVE لمدة سنة واحدة 12 شهراً عن جريدة الأهرام",
+   "sources": [
+    {
+     "sourceKey": "hotinformation",
+     "sourceName": "هوت انفورميشن — قسم المناقصات",
+     "sourceUrl": "https://hotinformation.news/%d9%85%d8%a4%d8%b3%d8%b3%d8%a9-%d8%a7%d9%84%d8%a3%d9%87%d8%b1%d8%a7%d9%85-%d8%a7%d9%84%d8%b5%d8%ad%d9%81%d9%8a%d8%a9-15/",
+     "applyUrl": null
+    }
+   ]
   },
   {
    "entity": "مؤسسة صحة مصر",
@@ -2975,6 +3066,48 @@
      "sourceKey": "hotinformation",
      "sourceName": "هوت انفورميشن — قسم المناقصات",
      "sourceUrl": "https://hotinformation.news/%d9%85%d8%b9%d9%87%d8%af-%d8%a8%d8%ad%d9%88%d8%ab-%d8%a7%d9%84%d8%a3%d8%b1%d8%a7%d8%b6%d9%8a-%d9%88%d8%a7%d9%84%d9%85%d9%8a%d8%a7%d9%87-%d9%88%d8%a7%d9%84%d8%a8%d9%8a%d8%a6%d8%a9-6/",
+     "applyUrl": null
+    }
+   ]
+  },
+  {
+   "id": "t-c406efff21e2",
+   "entity": "الاتحاد المصري للخماسي الحديث",
+   "description": "الاتحاد المصري للخماسي الحديث",
+   "publishedAt": "2026-12-26T10:32:37.000Z",
+   "publishedKnown": true,
+   "tenderType": null,
+   "tenderNumber": null,
+   "field": "بنية تحتية وشبكات وتراخيص",
+   "fields": [
+    "بنية تحتية وشبكات وتراخيص"
+   ],
+   "matchedKeywords": [
+    "استضافة"
+   ],
+   "relevance": 42,
+   "matchReason": "طابقت كلمات: استضافة — المجال الأساسي بنية تحتية وشبكات وتراخيص",
+   "newspaper": "Hot Information",
+   "sourceUrl": "https://hotinformation.news/%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d9%84%d9%84%d8%ae%d9%85%d8%a7%d8%b3%d9%8a-%d8%a7%d9%84%d8%ad%d8%af%d9%8a%d8%ab-2/",
+   "applyUrl": null,
+   "applyInfo": null,
+   "deadlineDate": null,
+   "deadlineRaw": null,
+   "inquiryDate": null,
+   "inquiryRaw": null,
+   "bookletDeadlineDate": null,
+   "bookletDeadlineRaw": null,
+   "bookletPriceRaw": null,
+   "guaranteeRaw": null,
+   "primarySource": "hotinformation",
+   "firstSeenAt": "2026-12-26T17:38:45.975Z",
+   "lastUpdatedAt": "2026-12-26T17:38:45.975Z",
+   "fullText": "مناقصة عامة لعملية تنظيم واستضافة فعاليات البطولات الدولية التي تقام بجمهورية مصر العربية (1) بطولة كأس العالم رقم 1 بمصر للخماسي الحديث خلال الفترة من 14 إلى 22/3/2027 (2) بطولة العالم للموانع والليزر – رن بمصر خلال الفترة من 12 إلى 17/3/2027 (3) بطولة العالم للناشئين أغسطس 2027 (4) بطولة العالم للشباب تحت 17 سنة أغسطس 2027 (تقدم العطاءات خلال أسبوع من تاريخ الإعلان)",
+   "sources": [
+    {
+     "sourceKey": "hotinformation",
+     "sourceName": "هوت انفورميشن — قسم المناقصات",
+     "sourceUrl": "https://hotinformation.news/%d8%a7%d9%84%d8%a7%d8%aa%d8%ad%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d8%b5%d8%b1%d9%8a-%d9%84%d9%84%d8%ae%d9%85%d8%a7%d8%b3%d9%8a-%d8%a7%d9%84%d8%ad%d8%af%d9%8a%d8%ab-2/",
      "applyUrl": null
     }
    ]
