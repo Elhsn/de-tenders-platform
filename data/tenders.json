@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generatedAt": "2026-12-30T06:10:18.235Z",
-  "tenderCount": 108,
+  "generatedAt": "2026-12-30T19:27:50.249Z",
+  "tenderCount": 109,
   "sourceCount": 23,
   "note": "بيانات عامة مجمعة من مصادر منشورة؛ الحقول غير المذكورة في المصدر تظهر غير مذكور."
  },
@@ -1500,7 +1500,7 @@
    "guaranteeRaw": null,
    "primarySource": "ebrd",
    "firstSeenAt": "2026-12-20T22:26:11.229Z",
-   "lastUpdatedAt": "2026-12-30T06:10:18.235Z",
+   "lastUpdatedAt": "2026-12-30T19:27:50.249Z",
    "id": "t-361fd28b8bad",
    "fullText": "View Notice | ECEPP function loadDialog() { var sessionAlive = \"1800\"; var notifyBefore = \"300\"; setTimeout(function () { alertify.alert(\"You are about to be logged out due to inactivity, please press 'OK' to continue using ECEPP.\") .setting({ 'onok': function () { $.get(\"/\", function (data, status) { }); clearTimeout(interval); loadDialog(); }, }) .setHeader('Session Timeout'); var interval = setTimeout(function () { $(\"body\").append(' Your browser does not support iframes. '); $(\"body\").append(' Your browser does not support iframes. '); alertify.alert(\"You have been logged out due to inactivity, please press 'OK' and then log back in to ECEPP.\") .setting({ 'onok': function () { window.location = '/delta/logout.jsp'; }, 'onclose': function () { window.location = '/delta/logout.jsp'; } }).setHeader('Session Timeout'); }, notifyBefore * 1000); }, (sessionAlive - notifyBefore) * 1000); }; loadDialog(); FilePond.registerPlugin(FilePondPluginFileValidateSize); $(document).ready(function() { $(\".chosen\").chosen(); }); $(function() { $(\".chosen-select\").chosen(); }); Skip to main content. Attention Translation are provided to assist users. Please note that any data entered into the system must only be entered in English. OK Attention Translation are provided to assist users. Please note that any data entered into the system must only be entered in English. OK --> Login / Register Home About EBRD Help Security Terms and Conditions Privacy Policy Home About EBRD --> Registration Search Opportunities News & Updates Help --> Egypt: ENTERPRISE RESOURCE PROGRAM (ERP) SYSTEM PHASE 1 AT ECM Invitation For Tenders Two Stage Project Name: CAIRO METRO LINE 1 MODERNISATION EBRD Project ID: 48298 Country: Egypt Client Name: National Authority for Tunnels ECEPP ID: 39962660 Procurement Exercise Name: ENTERPRISE RESOURCE PROGRAM (ERP) SYSTEM PHASE 1 AT ECM Procurement Exercise Description: Goods and Related Services in order to implement a comprehensive and integrated Enterprise Resource Planning (ERP) system . The system shall integrate all the required modules for metro system optimization and performance improvement. Type of Procurement: Goods Procurement Method: Open Tender Two Stage Business Sector: Municipal and Environmental Infrastructure Notice Type: Invitation For Tenders Two Stage Publication Date: 24/11/2026 11:19 Issue Date: 23/11/2026 13:00 Closing Date: 23/01/2027 10:00 Opportunity Status This opportunity is for information purposes only This opportunity is not yet open for response This opportunity is now open for response This opportunity is now closed for response Access Opportunity This opportunity is now open for response This opportunity is now open for you to view the documents loaded by the named client. Please use the \"Access Opportunity\" button to register/log in, view the documents and, if required, complete your response for this opportunity. Invitation For Tenders Two Stage 1. Funding Details The above named client intends to use part of the proceeds of a loan from/grant administered by the European Bank for Reconstruction and Development (the Bank) towards the cost of the above named contract(s). Additional financing information: NA 2. Information on the Procurement Exercise Contracts will be subject to the Bank's Procurement Policies and Rules and are open for participation for firms from any country, unless otherwise specified in the procurement documents. The type of contract and the procurement method is stated above. A full description of the procurement exercise is available within the documentation and is available free of charge in ECEPP. The documentation will include such information as: detailed technical and financial requirements; any information on lots; the expected outcome; eligibility and qualification requirements; contract start date; planned contract duration; any response requirements; any other relevant information. This procurement exercise will be conducted using the EBRD Client E-Procurement P",
    "sources": [
@@ -3195,6 +3195,48 @@
      "sourceKey": "hotinformation",
      "sourceName": "هوت انفورميشن — قسم المناقصات",
      "sourceUrl": "https://hotinformation.news/%d8%b4%d8%b1%d9%83%d8%a9-%d9%85%d9%8a%d8%a7%d9%87-%d8%a7%d9%84%d8%b4%d8%b1%d8%a8-%d9%88%d8%a7%d9%84%d8%b5%d8%b1%d9%81-%d8%a7%d9%84%d8%b5%d8%ad%d9%8a-%d8%a8%d9%85%d8%ad%d8%a7%d9%81%d8%b8%d8%a7%d8%aa-30/",
+     "applyUrl": null
+    }
+   ]
+  },
+  {
+   "id": "t-a97180e51620",
+   "entity": "الهيئة العامة للأبنية التعليمية",
+   "description": "الهيئة العامة للأبنية التعليمية",
+   "publishedAt": "2026-12-30T10:10:31.000Z",
+   "publishedKnown": true,
+   "tenderType": null,
+   "tenderNumber": null,
+   "field": "برمجيات وتطبيقات",
+   "fields": [
+    "برمجيات وتطبيقات"
+   ],
+   "matchedKeywords": [
+    "تطبيق"
+   ],
+   "relevance": 42,
+   "matchReason": "طابقت كلمات: تطبيق — المجال الأساسي برمجيات وتطبيقات",
+   "newspaper": "Hot Information",
+   "sourceUrl": "https://hotinformation.news/%d8%a7%d9%84%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%a9-%d9%84%d9%84%d8%a3%d8%a8%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85%d9%8a%d8%a9-49/",
+   "applyUrl": null,
+   "applyInfo": null,
+   "deadlineDate": null,
+   "deadlineRaw": null,
+   "inquiryDate": null,
+   "inquiryRaw": null,
+   "bookletDeadlineDate": null,
+   "bookletDeadlineRaw": null,
+   "bookletPriceRaw": null,
+   "guaranteeRaw": null,
+   "primarySource": "hotinformation",
+   "firstSeenAt": "2026-12-30T19:27:50.249Z",
+   "lastUpdatedAt": "2026-12-30T19:27:50.249Z",
+   "fullText": "مناقصة عامة رقم 172/2026/2027 لعملية صيانة سنوية مدارس المجموعة الأولى بالقاهرة (مدة سريان العطاءات 3 شهور ويسدد التأمين إلكترونيا أو بخطاب ضمان ساري لمدة 4 أشهر وتباع الكراسة بسعر التكلفة للمنشأت الصغيرة والمتناهية الصغر وللهيئة الحق في استبعاد أي عطاءات من الشركات التي لم تف بالتزاماتها السابقة مع الهيئة ويرفق مع المستندات أصل شهادة البيانات من اتحاد المقاولين ويكون المقاول مصنفا حتى المستوى الذي يناسب قيمة كافة الأعمال المتقدم عنها بالمناقصة ويجوز صرف دفعة مقدمة بحد أقصى 25% مقابل خطاب ضمان بنكي غير مشروط وبنفس القيمة والأسعار شاملة كافة الضرائب والرسوم والمصاريف وخلافه بما فيها ضريبة القيمة المضافة وتطبيقا لمنظومة الدفع الإلكتروني على الشركة المتقدمة بعطاء التقدم برقم حساب بنكي مصدق عليه من البنك المفتوح به الحساب والبنك المركزي بالمظروف الفني كما يتعين على الشركات المتنافسة أن تقوم بتسجيل بياناتها على موقع بوابة التعاقدات العامة www.etenders.gov.eg وعلى الجمعيات التعاونية تحديد أسم المقاول المرشح لتنفيذ كل مدرسة على حدة بالمظروف الفني مع ارفاق كافة بياناته مؤيدة بالمستندات وللهيئة الحق في رفض العطاء في حالة عدم تحديد المقاول المرشح للتنفيذ أو ثبوت عدم التزام المقاول المرشح بتعاقداته السابقة مع الهيئة ما لم ترشح الجمعية عضو أخر توافق عليه الهيئة لكل العمليات ) عن جريدة الأخبار",
+   "sources": [
+    {
+     "sourceKey": "hotinformation",
+     "sourceName": "هوت انفورميشن — قسم المناقصات",
+     "sourceUrl": "https://hotinformation.news/%d8%a7%d9%84%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%a9-%d9%84%d9%84%d8%a3%d8%a8%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85%d9%8a%d8%a9-49/",
      "applyUrl": null
     }
    ]
